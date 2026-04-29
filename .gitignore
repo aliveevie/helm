@@ -1,0 +1,23 @@
+.DS_Store
+.env
+.env.local
+*.log
+
+# Contracts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+
+# Keeper
+keeper/node_modules/
+keeper/dist/
+keeper/keeper.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
