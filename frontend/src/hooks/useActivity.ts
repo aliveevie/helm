@@ -15,9 +15,9 @@ export type ActivityItem = {
 };
 
 /**
- * Reads the last ~5000 blocks of Ticked events for the user. On mainnet this would be
- * backed by a Goldsky subgraph or a custom indexer (see architecture.md §8); direct RPC
- * log queries are fine for the hackathon testnet.
+ * Reads the last ~5000 blocks of Ticked events for the user. In production this would
+ * be backed by a subgraph or custom indexer; direct RPC log queries are sufficient
+ * here.
  */
 export function useActivity(user: Address | undefined) {
   const publicClient = usePublicClient();

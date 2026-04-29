@@ -12,9 +12,6 @@ export function Landing() {
       </header>
       <div className="flex-1 flex items-center justify-center px-6">
         <div className="max-w-2xl text-center">
-          <span className="chip text-accent border-accent/30 bg-accent/10 mb-6">
-            Bitcoin Track · Mezo Hackathon
-          </span>
           <h1 className="text-5xl font-semibold tracking-tight leading-tight">
             Autonomous MUSD risk manager for your Mezo Trove.
           </h1>
